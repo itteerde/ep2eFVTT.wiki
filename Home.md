@@ -6,3 +6,5 @@ Website/ Wiki communication tools, including issue readability.
 | --- | --- |
 | ok/done | ✅ |
 | fail/no | ❌ |
+
++ [GitHub Adding or editing wiki pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)
